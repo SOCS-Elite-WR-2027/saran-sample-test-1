@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [31dba7f] - 2026-12-24 15:24:58 IST
+
+- **Progression**: `886c98b` --> `56173aa` --> `31dba7f`
+- **Old Commit Hash**: `886c98b` (changelog commit: `56173aa`)
+- **New Commit Hash**: `31dba7f`
+- **Timestamp (IST)**: `2026-12-24 15:24:58 IST`
+- **Commit Message**: `docs(readme): add app name, parameters, coding sequence, and technical aspects`
+
+### Progression Summary
+Expanded README.md with dedicated sections for Name of the App, Parameters (reminder types, geofence radius, GPS filter, notification channel, storage keys, fallback center, APK size), Sequence of Coding (9-step build order), and Technical Aspects (framework, architecture, persistence, maps, geofencing, permissions, Android build stack).
+
+### Keylogger Report
+Newest log setup/keylogger/Windows/logs/2026-12-24__14-02-08.log is empty (0 bytes). Earlier session logs remain local and ignored by .gitignore. All technical values match the committed RemindMeThere source and build output.
+
+---
+
 ## [886c98b] - 2026-12-24 15:08:37 IST
 
 - **Progression**: `a702cdc` --> `96947d7` --> `886c98b`
