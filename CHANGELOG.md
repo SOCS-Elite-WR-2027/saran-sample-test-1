@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [573a65f] - 2026-12-26 13:53:49 IST
+
+- **Progression**: `31dba7f` --> `f1a41d1` --> `573a65f`
+- **Old Commit Hash**: `31dba7f` (changelog commit: `f1a41d1`)
+- **New Commit Hash**: `573a65f`
+- **Timestamp (IST)**: `2026-12-26 13:53:49 IST`
+- **Commit Message**: `chore(logs): add Windows keylogger session logs`
+
+### Progression Summary
+Added the 6 local Windows keylogger session .log files under setup/keylogger/Windows/logs/ per explicit user confirmation after a secret-pattern scan returned no matches.
+
+### Keylogger Report
+Tracked logs cover 2026-12-24 and 2026-12-26 (87 B to 3,098 B; newest is 2026-12-26__13-00-15.log). Left .gitignore rule intact for future logs; README.md edits and APK remain untouched.
+
+---
+
 ## [31dba7f] - 2026-12-24 15:24:58 IST
 
 - **Progression**: `886c98b` --> `56173aa` --> `31dba7f`
